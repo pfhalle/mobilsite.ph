@@ -1,0 +1,95 @@
+body{
+    background-color: #364022;
+}
+
+/* Brødtekst (standard for hele siden) */
+body {
+  font-family: 'Inter', sans-serif;
+  color: #fff;
+  line-height: 1.6;
+  margin: 30px; 
+  background-color: #364022; 
+}
+
+/* Overskrifter */
+h1, h2, h3 {
+  font-family: 'Lora', serif;
+  color: #fff;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* Sørg for at LI ikke har hvit bakgrunn */
+ul li {
+  background-color: transparent;
+}
+
+/* Fjern hvit bakgrunn fra lenkene i menyen */
+ul li a {
+  background-color: transparent;
+  color: #fff; /* hvit tekstfarge */
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* Når du hover på lenkene */
+ul li a:hover {
+  background-color: #BFAC9B;
+  color: #222;
+   }
+
+ul {
+list-style-type: none;
+margin: 0;
+padding: 10px;            /* keep only one padding */
+display: flex;            /* flex layout */
+gap: 20px;                /* space between flex items */
+}
+
+dl{
+  border: 2px solid #fff;
+  padding: 4px;
+  margin-bottom: 16px; /* 16px luft under hver dl */
+  background-color: #727355;
+  display: flow-root;
+  border-radius: 10px; /* ← gjør kantene runde */
+}
+
+a{
+  text-decoration: none;
+}
+
+/* Call to action klapp*/
+
+nav a:link{
+  background-color: #B4CED9;
+}
+nav a:visited{
+  background-color: #BFA688;
+}
+
+body{
+    font-family:'Courier New', Courier, monospace;
+}
+
+/* CTA klapp*/
+
+.knap{
+    font-size: 1em;
+    background-color: #727355;
+    padding: 1em;
+    margin-bottom: 20px;
+    place-items: center; 
+    border-radius: 1em;
+    text-decoration: none;
+    display: block;
+
+    display: flex;               /* Bruk flexbox */
+    justify-content: center;     /* Sentrer horisontalt */
+    align-items: center;
+}
+
+.knap:hover {
+    background-color: #BFAC9B; color:#BFAC9B;
+}
